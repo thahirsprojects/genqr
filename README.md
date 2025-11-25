@@ -22,7 +22,7 @@ This application allows users to enter a URL (must start with `https://`) and in
 
 You can test the generator using this sample URL:
 
-[Genqr]()
+[Genqr](https://webgenqr.web.app/)
 
 ---
 
