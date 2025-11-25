@@ -40,7 +40,7 @@ function App() {
     <>
       <div className="min-h-screen w-full flex flex-col items-center justify-center bg-gradient-to-br from-rose-400 to-indigo-400">
         <div
-          className="w-full max-w-md p-8 bg-white rounded-3xl shadow-lg shadow-black/40 hover:shadow-2xl flex flex-col
+          className="max-w-md p-16 bg-white rounded-3xl shadow-lg shadow-black/40 hover:shadow-2xl flex flex-col
          items-center hover:scale-105 transition-all ease-in-out duration-400"
         >
           <div className="flex flex-col items-center mb-6">
